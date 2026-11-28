@@ -5,6 +5,8 @@
 
 function hasUser(users, name) {
   // your code
+  const found = users.find((user) => user.name === name);
+  return found !== undefined;
 }
 
 const users = [

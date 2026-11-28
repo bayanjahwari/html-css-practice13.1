@@ -6,6 +6,8 @@
 
 function getCityOf(users, name) {
   // your code
+  const user = users.find((u) => u.name === name);
+  return user ? user.city : null;
 }
 
 const users = [

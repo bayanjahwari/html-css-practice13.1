@@ -6,6 +6,8 @@
 
 function getFirstNameFromCity(users, city) {
   // your code
+  const match = users.find((user) => user.city === city);
+  return match ? match.name : null;
 }
 
 const users = [

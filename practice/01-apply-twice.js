@@ -6,6 +6,8 @@
 
 function applyTwice(value, action) {
   // your code
+  const firstResult = action(value);
+  return action(firstResult);
 }
 
 // Expected output:

@@ -6,6 +6,8 @@
 
 function getPriceOf(products, name) {
   // your code
+  const product = products.find((item) => item.name === name);
+  return product ? product.price : null;
 }
 
 const products = [

@@ -5,6 +5,7 @@
 
 function countExpensive(products, limit) {
   // your code
+  return products.filter((product) => product.price > limit).length;
 }
 
 const products = [
